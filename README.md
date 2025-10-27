@@ -6,12 +6,12 @@
 ### About Me
 Hi, I’m Adrian, a developer with an eagerness to grow and expand my skills across diverse fields. In my projects I push to cover diverse topics, allowing me to expand my horizons.
 <div id="badges" align="center">
-  <a href="https://linkedin.com/in/adrian-zar%C4%99ba-5b1a702b1">
+  <a href="https://linkedin.com/in/zarebaadrian">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
   <a href="https://gitlab.com/Eques72">
-    <img src="https://img.shields.io/static/v1?message=GitLab&logo=gitlab&label=&color=ea6a2c&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  <a href="mailto:adrian.zareba842@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
+    <img src="https://img.shields.io/static/v1?message=GitLab&logo=gitlab&label=&color=ea6a2c&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gitlab logo"  />
+  <a href="mailto:adrian.zareba842@proton.me">
+    <img src="https://img.shields.io/static/v1?message=Proton&logo=proton&label=&color=228fc7&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="proton logo"  />
   </a> 
 </div>
 <div id='views' align="center">
