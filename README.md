@@ -31,7 +31,7 @@ Hi, I’m Adrian, a developer with an eagerness to grow and expand my skills acr
   <img src="https://github.com/devicons/devicon/blob/master/icons/tensorflow/tensorflow-original.svg" title="Tensorflow" alt="TF" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/sqldeveloper/sqldeveloper-original.svg" title="SQL" alt="SQL" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/unity/unity-original.svg"  title="Unity" alt="Unity" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/rust-lang/rust-artwork/blob/master/logo/rust-logo-128x128.png" title="Rust" alt="Rust" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/rust-lang/rust-artwork/blob/main/logo/rusty/rust-logo-256x256.png" title="Rust" alt="Rust" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/powershell/powershell-original.svg" title="Powershell" alt="PS" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/gimp/gimp-plain.svg" title="Gimp" alt="Gimp" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/godot/godot-original.svg" title="Godot" alt="Godot" width="40" height="40"/>&nbsp;
@@ -40,4 +40,4 @@ Hi, I’m Adrian, a developer with an eagerness to grow and expand my skills acr
 </div>
 
 ---
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Eques72&layout=compact&theme=vision-friendly-dark&langs_count=8&hide=shaderlab,hlsl,javascript)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Eques72&layout=compact&theme=vision-friendly-dark&langs_count=8&hide=shaderlab,hlsl,javascript)](https://github.com/anuraghazra/github-readme-stats)
