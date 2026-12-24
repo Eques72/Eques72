@@ -14,8 +14,11 @@ Hi, I’m Adrian, a developer with an eagerness to grow and expand my skills acr
     <img src="https://img.shields.io/static/v1?message=Proton&logo=proton&label=&color=228fc7&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="proton logo"  />
   </a> 
 </div>
-<div id='views' align="center">
-	<img src="https://komarev.com/ghpvc/?username=Eques72&style=flat-square&color=blue" alt=""/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Eques72&style=for-the-badge&color=a17f44&label=PROFILE+VIEWS&labelColor=555555" alt="Profile views"/>
+  <br/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FEques72%2FEques72%2Fmain%2Fdownloads.json&label=Total%20Mod%20Downloads&query=%24.downloads&style=for-the-badge&color=a17f44&labelColor=555555" alt="Total Mods Downloads"/>
 </div>
 
 ---
