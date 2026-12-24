@@ -11,7 +11,7 @@ Hi, I’m Adrian, a developer with an eagerness to grow and expand my skills acr
   <a href="https://gitlab.com/Eques72">
     <img src="https://img.shields.io/static/v1?message=GitLab&logo=gitlab&label=&color=ea6a2c&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gitlab logo"  />
   <a href="mailto:adrian.zareba.contact@pm.me">
-    <img src="https://img.shields.io/static/v1?message=Proton&logo=proton&label=&color=228fc7&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="proton logo"  />
+    <img src="https://img.shields.io/static/v1?message=Email&logo=proton&label=&color=228fc7&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="proton logo"  />
   </a> 
 </div>
 
